@@ -1,0 +1,67 @@
+#EXTM3U
+
+#EXTINF:-1, TVG-ID="1" tvg-name="AL24NEWS قناة الجزائر الدّولية" tvg-language="Arabic" tvg-logo="https://seeklogo.com/images/A/al24-news-logo-77ADAA7FAC-seeklogo.com.png" group-title="News",AL24NEWS قناة الجزائر الدّولية
+https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/corp/66_al24_u4yga6h_1080p/chunks.m3u8
+
+#EXTINF:-1, TVG-ID="2" tvg-name="AlJazeera" tvg-language="Arabic" tvg-logo="https://i.imgur.com/7bRVpnu.png" group-title="News",AlJazeera
+https://live-hls-v3-aja.getaj.net/AJA-V3/index.m3u8
+
+#EXTINF:-1, TVG-ID="3" tvg-name="الشرقية" tvg-language="Arabic" tvg-logo="https://www.alsharqiya.com/Content/web-assets/img/logo.png" group-title="News",الشرقية
+https://5d94523502c2d.streamlock.net/home/mystream/chunklist.m3u8
+
+#EXTINF:-1, TVG-ID="4" tvg-name="دجلة" tvg-language="Arabic" tvg-logo="https://dijlah.tv/LogoMob.png" group-title="News",دجلة
+https://ghaasiflu.online/Dijlah/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1, TVG-ID="5" tvg-name="Saudi Sunnah" tvg-language="Arabic" tvg-logo="https://ewsat.com/img/AL_SUNNAH_NABAWIYAH.png" group-title="Religion",Saudi Sunnah
+http://m.live.net.sa:1935/live/sunnah/chunklist_w364295954.m3u8
+
+#EXTINF:-1, TVG-ID="6" tvg-name="Quran Saudi TV" tvg-language="Arabic" tvg-logo="https://vectorseek.com/wp-content/uploads/2024/02/Saudi-TV-Qurran-Channle-Logo-Vector.svg-.png" group-title="Religion",Quran Saudi TV
+http://m.live.net.sa:1935/live/quran/chunklist_w994500087.m3u8
+
+#EXTINF:-1, TVG-ID="7" tvg-name="Bahrain Quran" tvg-language="Arabic" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.lyngsat.com%2Flogo%2Ftv%2Fbb%2Fbahrain-the-holy-quran-bh.png&f=1&nofb=1&ipt=3a40a313bc77a5017ba24c072face89a61958ac4bbde51ffd4b14b3937ba4b37" group-title="Religion",Bahrain Quran
+https://5c7b683162943.streamlock.net/live/ngrp:bahrainquran_all/playlist.m3u8
+
+#EXTINF:-1, TVG-ID="8" tvg-name="Bahrain TV" tvg-language="Arabic" tvg-logo="https://www.tvchannellists.com/wiki/images/thumb/6/6c/Bahrain_TV.png/600px-Bahrain_TV.png?20230115133040" group-title="General",Bahrain TV
+https://5c7b683162943.streamlock.net/live/ngrp:bahraintvmain_all/playlist.m3u8
+
+#EXTINF:-1, TVG-ID="9" tvg-name="Sharjah TV" tvg-language="Arabic" tvg-logo="https://i.imgur.com/tq5Aj9i.png" group-title="Religion",Sharjah TV
+https://svs.itworkscdn.net/smc1live/smc1.smil/playlist.m3u8
+
+#EXTINF:-1, TVG-ID="10" tvg-name="Al Khalij" tvg-language="Arabic" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.lyngsat.com%2Flogo%2Ftv%2Faa%2Fal_khalij_tv_uk.png&f=1&nofb=1&ipt=81d906528cc17d70869bb1467c986c1a9b78f076bff6890b50bc94df15257208" group-title="General",Al Khalij
+https://mn-nl.mncdn.com/khalij/khalij/playlist.m3u8
+
+#EXTINF:-1, TVG-ID="11" tvg-name="الكويت 1" tvg-language="Arabic" tvg-logo="https://admango.cdn.mangomolo.com/analytics/uploads/195/65a92f2a88.png" group-title="General",الكويت 1
+https://kwtktv1ta.cdn.mangomolo.com/ktv1/smil:ktv1.stream.smil/chunklist.m3u8
+
+#EXTINF:-1, TVG-ID="12" tvg-name="الكويت 2" tvg-language="Arabic" tvg-logo="https://admango.cdn.mangomolo.com/analytics/uploads/195/669d093581.png" group-title="General",الكويت 2
+https://kwtktv2ta.cdn.mangomolo.com/ktv2/smil:ktv2.stream.smil/chunklist.m3u8
+
+#EXTINF:-1, TVG-ID="13" tvg-name="إثراء" tvg-language="Arabic" tvg-logo="https://admango.cdn.mangomolo.com/analytics/uploads/195/669d08f2c0.png" group-title="General",إثراء
+https://kwtethta.cdn.mangomolo.com/eth/smil:eth.stream.smil/chunklist.m3u8
+
+#EXTINF:-1, TVG-ID="14" tvg-name="الكويت القرين" tvg-language="Arabic" tvg-logo="https://admango.cdn.mangomolo.com/analytics/uploads/195/65a92f88cc.png" group-title="General",الكويت القرين
+https://kwtktvaqta.cdn.mangomolo.com/ktvaq/smil:tktvaq.stream.smil/chunklist.m3u8
+
+#EXTINF:-1, TVG-ID="15" tvg-name="Lana لـــنـــا" tvg-language="Arabic" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.--R3iDjY0vbH5ZUBT7aa9wHaHa%3Fpid%3DApi&f=1&ipt=ee8d7de035ad8bf70cd3f8a44ffa54f0134b61e3ff64532ccea235a4aeb18b33&ipo=images" group-title="General",Lana لـــنـــا
+https://p-ltv.akamaized.net/ltv/ltv_1.m3u8
+
+#EXTINF:-1, TVG-ID="16" tvg-name="Syria TV تلفزيون سوريا" tvg-language="Arabic" tvg-logo="https://www.syria.tv/themes/custom/syriatv_revamp/logo.png" group-title="General",Syria TV تلفزيون سوريا
+https://svs.itworkscdn.net/syriatvlive/syriatv.smil/syriatvpublish/syriatv_720p/chunks_dvr.m3u8
+
+#EXTINF:-1, TVG-ID="17" tvg-name="عُمان" tvg-language="Arabic" tvg-logo="https://raw.githubusercontent.com/fraudiay79/logos/master/om/omantv.png" group-title="General",عُمان
+https://partneta.cdn.mgmlcdn.com/omantv/smil:omantv.stream.smil/chunklist.m3u8
+
+#EXTINF:-1, TVG-ID="18" tvg-name="عُمان الثقافية" tvg-language="Arabic" tvg-logo="https://raw.githubusercontent.com/fraudiay79/logos/master/om/omancultural.png" group-title="General",عُمان الثقافية
+https://partwota.cdn.mgmlcdn.com/omcultural/smil:omcultural.stream.smil/chunklist.m3u8
+
+#EXTINF:-1, TVG-ID="19" tvg-name="عُمان مباشر" tvg-language="Arabic" tvg-logo="https://raw.githubusercontent.com/fraudiay79/logos/master/om/omanlive.png" group-title="General",عُمان مباشر
+https://partwota.cdn.mgmlcdn.com/omlive/smil:omlive.stream.smil/chunklist.m3u8
+
+#EXTINF:-1, TVG-ID="20" tvg-name="شِهاب" tvg-language="Arabic" tvg-logo="https://www.lyngsat.com/logo/tv/ss/shihab-tv-iq.png" group-title="Enfants",شِهاب
+https://s1.ettehadlive.com/live/67/chunklist.m3u8
+
+#EXTINF:-1, TVG-ID="21" tvg-name="أطفال و مواهب" tvg-language="Arabic" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.X-a8ik6W0SFNRYQN3AgRLAHaEc%3Fpid%3DApi&f=1&ipt=07371a31f08cb8d98cd88a2a62ef838a09ffad560500400631c5379cdf54a065&ipo=images" group-title="Enfants",أطفال و مواهب
+https://5d658d7e9f562.streamlock.net/atfal1.com/atfal2/playlist.m3u8
+
+#EXTINF:-1, TVG-ID="22" tvg-name="Amou Yazid TV" tvg-language="Arabic" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.JAUAF2O5lyOcZfnKMNSnYwHaD4%3Fpid%3DApi&f=1&ipt=3af7971634c62c23559cd6bbea6fd2392cc0aef95457a4bcceb5505a22d8b84b&ipo=images" group-title="Enfants",Amou Yazid TV
+http://mkstream.servehttp.com:1940/AmouYazid/ay1/chunklist.m3u8
